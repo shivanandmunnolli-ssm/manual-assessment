@@ -18,7 +18,7 @@ To test Gmail Compose functionality for sending an email with:
 
 ## Repository Contents
 
-* Gmail_Compose_Assessment.xlsx
+* Manual_Assessment.xlsx
 
 ## Coverage
 
