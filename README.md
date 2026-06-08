@@ -32,4 +32,3 @@ The test suite covers:
 * Attachments
 * Hyperlinks
 * Emojis
-* Formatting Options
